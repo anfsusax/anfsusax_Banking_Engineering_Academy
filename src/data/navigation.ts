@@ -1,4 +1,4 @@
-import { LayoutDashboard, Landmark, Compass, Boxes, GitBranch, FlaskConical, Library, Map, Route, FolderTree, Layers3, Bug, ScrollText, Timer } from 'lucide-react'
+import { LayoutDashboard, Landmark, Compass, Boxes, GitBranch, FlaskConical, Library, Map, Route, FolderTree, Layers3, Bug, ScrollText, Timer, CheckCircle2 } from 'lucide-react'
 
 export const navigationGroups = [
   {
@@ -8,6 +8,7 @@ export const navigationGroups = [
       { label: 'Apresentação', to: '/', icon: Compass },
       { label: 'Como estudar', to: '/como-estudar', icon: Route },
       { label: 'Nossa metodologia', to: '/metodologia', icon: Compass },
+      { label: 'Aula 32 — Critérios', to: '/aula-32-criterios-de-aceitacao', icon: CheckCircle2, badge: 'Aguardando' },
       { label: 'Roadmap', to: '/roadmap', icon: Map },
     ],
   },

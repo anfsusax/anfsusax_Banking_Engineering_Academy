@@ -1,6 +1,7 @@
 export type TipoBlocoAula =
   | 'texto'
   | 'titulo'
+  | 'painel'
   | 'imagem'
   | 'ilustracao'
   | 'diagrama'

@@ -13,6 +13,7 @@ import { PromptsPage } from './pages/PromptsPage'
 import { DiaryPage } from './pages/DiaryPage'
 import { ExercisesPage } from './pages/ExercisesPage'
 import { MethodologyPage } from './pages/MethodologyPage'
+import { AcceptanceCriteriaLessonPage } from './pages/AcceptanceCriteriaLessonPage'
 
 export default function App() {
   return (
@@ -34,6 +35,7 @@ export default function App() {
           <Route path="diario-engenharia" element={<DiaryPage />} />
           <Route path="exercicios" element={<ExercisesPage />} />
           <Route path="metodologia" element={<MethodologyPage />} />
+          <Route path="aula-32-criterios-de-aceitacao" element={<AcceptanceCriteriaLessonPage />} />
           <Route path="*" element={<InformationPage />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />

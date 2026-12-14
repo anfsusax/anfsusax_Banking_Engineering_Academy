@@ -45,4 +45,14 @@ describe('ANF SUSAX foundation', () => {
     expect(screen.getByRole('heading', { name: 'Mapa radial de capacidades' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'Checklist da primeira jornada' })).toBeInTheDocument()
   })
+
+  it('renders Aula 32 with provisional business rules and unvalidated criteria', () => {
+    window.history.replaceState({}, '', '/aula-32-criterios-de-aceitacao')
+    render(<App />)
+
+    expect(screen.getByRole('heading', { name: 'Critérios de aceitação' })).toBeInTheDocument()
+    expect(screen.getAllByText('BR-016').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('Não evidenciada').length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/aguardando aprovação das regras de negócio/i).length).toBeGreaterThan(0)
+  })
 })
