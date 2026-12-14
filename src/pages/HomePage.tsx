@@ -29,40 +29,13 @@ export function HomePage() {
         </motion.div>
 
         <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.65, delay: 0.08 }}>
-          <svg className="bank-diagram" viewBox="0 0 560 420" role="img" aria-label="Ilustração de arquitetura bancária com núcleo financeiro e serviços integrados">
-            <defs>
-              <linearGradient id="bank" x1="0" y1="0" x2="1" y2="1">
-                <stop stopColor="#2563EB" />
-                <stop offset="1" stopColor="#22D3EE" />
-              </linearGradient>
-              <filter id="glow"><feGaussianBlur stdDeviation="12" /></filter>
-            </defs>
-            <ellipse cx="280" cy="210" rx="200" ry="145" fill="#2563EB" opacity=".05" filter="url(#glow)" />
-            <g fill="none" stroke="#94A3B8" strokeOpacity=".25">
-              <path d="M280 210H95M280 210H465M280 210V74M280 210V346" />
-              <circle cx="280" cy="210" r="136" />
-            </g>
-            <g>
-              <rect x="194" y="128" width="172" height="164" rx="18" fill="#102A46" stroke="#2563EB" strokeWidth="2" />
-              <rect x="214" y="148" width="132" height="124" rx="12" fill="#0B2039" stroke="#22D3EE" strokeOpacity=".5" />
-              <path d="M280 169l38 22v44l-38 22-38-22v-44z" fill="url(#bank)" opacity=".9" />
-              <path d="M280 169v44l38 22M280 213l-38 22" fill="none" stroke="#F8FAFC" strokeOpacity=".9" />
-            </g>
-            {[
-              { x: 55, y: 118, w: 118, h: 82, label: 'CUSTOMERS', c: '#22D3EE' },
-              { x: 387, y: 118, w: 118, h: 82, label: 'PAYMENTS', c: '#8B5CF6' },
-              { x: 55, y: 250, w: 118, h: 82, label: 'ACCOUNTS', c: '#10B981' },
-              { x: 387, y: 250, w: 118, h: 82, label: 'FRAUD', c: '#F59E0B' },
-            ].map((node) => (
-              <g key={node.label}>
-                <rect x={node.x} y={node.y} width={node.w} height={node.h} rx="12" fill="#102A46" stroke={node.c} strokeOpacity=".62" />
-                <circle cx={node.x + 18} cy={node.y + 20} r="5" fill={node.c} />
-                <text x={node.x + 30} y={node.y + 24} fill="#F8FAFC" fontSize="10" fontWeight="700">{node.label}</text>
-                <rect x={node.x + 16} y={node.y + 42} width={node.w - 32} height="5" rx="2.5" fill="#94A3B8" opacity=".22" />
-                <rect x={node.x + 16} y={node.y + 54} width={(node.w - 32) * .68} height="5" rx="2.5" fill="#94A3B8" opacity=".14" />
-              </g>
-            ))}
-          </svg>
+          <div className="hero-image-frame">
+            <img
+              className="hero-image"
+              src="/images/banking/sede-anf-susax.png"
+              alt="Sede do ANF SUSAX ao anoitecer"
+            />
+          </div>
           <div className="status-pill"><span className="status-dot" /> Sistema em evolução controlada</div>
         </motion.div>
       </section>

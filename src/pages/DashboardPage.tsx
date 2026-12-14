@@ -16,6 +16,17 @@ export function DashboardPage() {
       </div>
 
       <div className="dashboard-grid">
+        <aside className="panel dashboard-profile">
+          <img
+            src="/images/services/executivo-anf-susax.png"
+            alt="Executivo diante da sede do ANF SUSAX"
+          />
+          <div className="profile-caption">
+            <span>Mentor da jornada</span>
+            <strong>Engenharia bancária na prática</strong>
+          </div>
+        </aside>
+
         <section className="panel">
           <div style={{ display: 'flex', justifyContent: 'space-between', color: 'var(--muted)', fontSize: 12 }}>
             <span>Progresso geral</span><strong style={{ color: 'var(--text)' }}>{progress}%</strong>
