@@ -36,4 +36,13 @@ describe('ANF SUSAX foundation', () => {
     expect(screen.getAllByText('Clientes').length).toBeGreaterThan(0)
     expect(screen.getAllByText('Contabilidade').length).toBeGreaterThan(0)
   })
+
+  it('renders methodology and its interactive account checklist', () => {
+    window.history.replaceState({}, '', '/metodologia')
+    render(<App />)
+
+    expect(screen.getByRole('heading', { name: /um problema de negócio/i })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Mapa radial de capacidades' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Checklist da primeira jornada' })).toBeInTheDocument()
+  })
 })

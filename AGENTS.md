@@ -62,6 +62,10 @@ Sincronizacao 001: visao do negocio, capacidades, onze contextos candidatos, arq
 - Distinguir implementado, em discussao e planejado.
 - Atualizar a nomenclatura oficial em portugues sem acentos em identificadores tecnicos.
 - Nao avancar para etapas nao autorizadas.
+- Sempre reproduzir integralmente novas aulas recebidas, preservando titulos, explicacoes, exemplos, imagens, diagramas, simuladores e sua ordem original.
+- Nao substituir recursos visuais elaborados por listas tecnicas ou galerias desconexas.
+- Utilizar blocos educacionais ordenados e dados tipados sem criar um CMS complexo.
+- Preservar a posicao relativa de imagens e diagramas dentro de cada aula.
 
 ## Procedimento de validacao
 Executar, nesta ordem:

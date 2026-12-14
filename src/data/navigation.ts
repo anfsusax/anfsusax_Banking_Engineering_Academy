@@ -7,6 +7,7 @@ export const navigationGroups = [
       { label: 'Dashboard', to: '/dashboard', icon: LayoutDashboard },
       { label: 'Apresentação', to: '/', icon: Compass },
       { label: 'Como estudar', to: '/como-estudar', icon: Route },
+      { label: 'Nossa metodologia', to: '/metodologia', icon: Compass },
       { label: 'Roadmap', to: '/roadmap', icon: Map },
     ],
   },
