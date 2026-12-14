@@ -20,3 +20,5 @@ npm run test
 ## Escopo atual
 
 Entrega A: projeto React/TypeScript, identidade visual, navegacao responsiva, pagina inicial e dashboard com persistencia local de tema e progresso.
+
+Sincronizacao 001: paginas educativas sobre fundacao da arquitetura, Clean Architecture, mapa dos onze contextos, evolucao da Solution, dominio Clientes, central de engenharia, prompts, diario e exercicios.

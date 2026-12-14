@@ -51,6 +51,17 @@ Decisoes arquiteturais devem ser registradas em ADRs nas proximas entregas. Docu
 
 ## Etapa atual
 Entrega A concluida: fundacao visual, layout responsivo, navegacao, pagina inicial e dashboard.
+Sincronizacao 001: visao do negocio, capacidades, onze contextos candidatos, arquitetura alvo, fundacao da Solution, padronizacao em portugues e introducao ao dominio Clientes.
+
+## Sincronizacao permanente
+- Inspecionar o site existente e identificar a etapa atual do projeto bancario.
+- Consultar o pacote de sincronizacao disponivel antes de alterar o site.
+- Preservar aulas anteriores e acrescentar somente conhecimento confirmado.
+- Atualizar documentacao, diagramas, Explorador da Solution, exemplos, fluxos, depuracao, exercicios, prompts, diario e roadmap.
+- Nao inventar arquivos, classes, testes, commits, datas ou resultados de compilacao.
+- Distinguir implementado, em discussao e planejado.
+- Atualizar a nomenclatura oficial em portugues sem acentos em identificadores tecnicos.
+- Nao avancar para etapas nao autorizadas.
 
 ## Procedimento de validacao
 Executar, nesta ordem:

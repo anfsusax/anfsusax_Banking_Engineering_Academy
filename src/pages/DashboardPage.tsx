@@ -16,6 +16,19 @@ export function DashboardPage() {
       </div>
 
       <div className="dashboard-grid">
+        <aside className="panel progress-sectors">
+          <h2>Indicadores separados</h2>
+          {[
+            ['Desenvolvimento bancário', 'Etapa 001 informada'],
+            ['Documentação educacional', 'Fundação sincronizada'],
+            ['Progresso individual', `${progress}%`],
+          ].map(([titulo, valor]) => (
+            <div className="sector-progress" key={titulo}>
+              <span>{titulo}</span>
+              <strong>{valor}</strong>
+            </div>
+          ))}
+        </aside>
         <aside className="panel dashboard-profile">
           <img
             src="/images/services/executivo-anf-susax.png"

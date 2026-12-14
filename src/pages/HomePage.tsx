@@ -44,8 +44,8 @@ export function HomePage() {
         {[
           ['11', 'microsserviços candidatos'],
           ['4', 'grupos de responsabilidades'],
-          ['16', 'módulos planejados'],
-          ['8', 'laboratórios planejados'],
+          ['001', 'etapa atual informada'],
+          ['002', 'próxima etapa planejada'],
           ['0%', 'progresso individual'],
         ].map(([value, label]) => (
           <article className="metric" key={label}>

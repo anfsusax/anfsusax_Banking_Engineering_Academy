@@ -27,4 +27,13 @@ describe('ANF SUSAX foundation', () => {
     await user.click(screen.getByRole('button', { name: /ativar tema claro/i }))
     expect(document.documentElement.dataset.theme).toBe('light')
   })
+
+  it('renders the eleven candidate contexts in Portuguese', async () => {
+    window.history.replaceState({}, '', '/context-map')
+    render(<App />)
+
+    expect(screen.getByRole('heading', { name: 'Mapa de Contextos' })).toBeInTheDocument()
+    expect(screen.getAllByText('Clientes').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('Contabilidade').length).toBeGreaterThan(0)
+  })
 })
