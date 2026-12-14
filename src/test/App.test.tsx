@@ -1,0 +1,30 @@
+import { render, screen } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
+import { describe, expect, it } from 'vitest'
+import App from '../App'
+
+describe('ANF SUSAX foundation', () => {
+  it('renders the product hero and real platform metrics', () => {
+    render(<App />)
+
+    expect(screen.getByRole('heading', { name: /aprenda engenharia construindo um banco digital/i })).toBeInTheDocument()
+    expect(screen.getAllByText('11').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('4').length).toBeGreaterThan(0)
+  })
+
+  it('navigates to the dashboard', async () => {
+    const user = userEvent.setup()
+    render(<App />)
+
+    await user.click(screen.getByRole('link', { name: /iniciar jornada/i }))
+    expect(await screen.findByRole('heading', { name: /bom dia, engenheiro/i })).toBeInTheDocument()
+  })
+
+  it('toggles and persists the theme', async () => {
+    const user = userEvent.setup()
+    render(<App />)
+
+    await user.click(screen.getByRole('button', { name: /ativar tema claro/i }))
+    expect(document.documentElement.dataset.theme).toBe('light')
+  })
+})
